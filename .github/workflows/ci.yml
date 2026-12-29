@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest          # fresh Linux runner (Chrome preinstalled)
     steps:
       - uses: actions/checkout@v4          # copy the repo onto the runner
-      - uses: actions/setup-java@v4        # install Java
+      - uses: actions/setup-java@v5        # install Java
         with:
           distribution: temurin
           java-version: '17'
