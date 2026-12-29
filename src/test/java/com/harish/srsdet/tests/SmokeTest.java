@@ -17,7 +17,7 @@ public class SmokeTest extends BaseTest {
     public void googleHomeTitleContainsGoogle() {
         driver.get(BASE_URL);                                       // open the home page
         String title = driver.getTitle();                           // read the tab title
-        Assert.assertTrue(title.contains("google"),                   // exact, case-sensitive match
+        Assert.assertTrue(title.contains("Google"),                   // exact, case-sensitive match
                 "Unexpected title: " + title);                      // Step 7: change "Ring" to break it
     }
 
