@@ -4,7 +4,7 @@ pipeline {
 
     environment {
         CI = 'true'                                  // BaseTest sees this and runs Chrome headless
-        'PATH+HOMEBREW' = '/opt/homebrew/bin'        // let Jenkins find mvn and java on your Mac
+        PATH = "/opt/homebrew/bin:${env.PATH}"        // let Jenkins find mvn and java on your Mac
     }
 
     options {
